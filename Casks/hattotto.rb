@@ -1,8 +1,8 @@
 cask "hattotto" do
-  version "0.14.2"
-  sha256 "bbe053138f84f0d83d633452728e289b9b639c69facb38d564d891cd308e74f4"
+  version "0.15.0"
+  sha256 "973ffaaff9c45cdd1200beb6c92512f0313a8451aa6d2c5a6a6c8cfdecd9e3c9"
 
-  url "https://github.com/somei-san/hattotto/releases/download/v#{version}/Hattotto_0.14.2_universal.dmg"
+  url "https://github.com/somei-san/hattotto/releases/download/v#{version}/Hattotto_0.15.0_universal.dmg"
   name "Hattotto"
   desc "Stickies-style sticky notes desktop app"
   homepage "https://github.com/somei-san/hattotto"
